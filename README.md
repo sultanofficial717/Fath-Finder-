@@ -43,21 +43,22 @@ This C++ project implements a **Tower Detection System** that allows users to ma
 ---
 
 ### Prerequisites:
-- C++11 or higher
+- C++17 or higher
 - C++ Standard Library
+- Windows with MinGW, or another compiler that provides `conio.h` (the code uses it, so it does not compile as-is on Linux/macOS)
 
 ---
 
 ### How to Use:
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/yourusername/TowerDetectionSystem.git
-   cd TowerDetectionSystem
+   git clone https://github.com/sultanofficial717/Fath-Finder-.git
+   cd Fath-Finder-
    ```
 
 2. **Compile the Code:**
    ```bash
-   g++ -o tower_detection_system main.cpp
+   g++ -std=c++17 -o tower_detection_system "PATH FINDING.cpp"
    ```
 
 3. **Run the Program:**
@@ -110,9 +111,9 @@ Node 2: (0, 10) (1, 2)
 ---
 
 ### Files:
-- `main.cpp`: The main program file with all the logic for the Tower Detection System.
-- `graph.txt`: The file used to store graph data (nodes and edges).
-- `users.txt`: The file used to store user credentials (username and password).
+- `PATH FINDING.cpp`: The main program file with all the logic for the Tower Detection System.
+- `graph.txt`: Created by the program when you save the graph (not included in the repo).
+- `users.txt`: Created by the program when you register (not included in the repo).
 
 ---
 
